@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="BRACU Ride Share Crest">
+  <defs>
+    <linearGradient id="bracuShieldGrad" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F2C59"/>
+      <stop offset="100%" stop-color="#071D3B"/>
+    </linearGradient>
+    <linearGradient id="bracuGoldGrad" x1="16" y1="12" x2="48" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#EAB308"/>
+    </linearGradient>
+  </defs>
+  <path d="M32 4L54 12V29C54 44.2 44.5 54.4 32 60C19.5 54.4 10 44.2 10 29V12L32 4Z" fill="url(#bracuShieldGrad)" stroke="url(#bracuGoldGrad)" stroke-width="2.5"/>
+  <path d="M32 10L48 15.8V28.5C48 40.3 40.9 48.5 32 53.2C23.1 48.5 16 40.3 16 28.5V15.8L32 10Z" fill="#0A2347" stroke="#F59E0B" stroke-opacity="0.35" stroke-width="1"/>
+  <!-- Stylized Carpool / Route Emblem -->
+  <path d="M21 34.5C21 31.5 23.2 29.5 26 29.5H38C40.8 29.5 43 31.5 43 34.5V39.5C43 40.3 42.3 41 41.5 41H39.5V42.5C39.5 43.3 38.8 44 38 44H36.5C35.7 44 35 43.3 35 42.5V41H29V42.5C29 43.3 28.3 44 27.5 44H26C25.2 44 24.5 43.3 24.5 42.5V41H22.5C21.7 41 21 40.3 21 39.5V34.5Z" fill="#FFFFFF"/>
+  <path d="M23.5 29.5L26 24.2C26.5 23.2 27.5 22.5 28.6 22.5H35.4C36.5 22.5 37.5 23.2 38 24.2L40.5 29.5H23.5Z" fill="url(#bracuGoldGrad)"/>
+  <circle cx="25.5" cy="35.5" r="2" fill="#071D3B"/>
+  <circle cx="38.5" cy="35.5" r="2" fill="#071D3B"/>
+  <path d="M29.5 35.5H34.5" stroke="#071D3B" stroke-width="2" stroke-linecap="round"/>
+  <!-- Top Star / Campus Beacon -->
+  <circle cx="32" cy="16.5" r="2.2" fill="#F59E0B"/>
+</svg>

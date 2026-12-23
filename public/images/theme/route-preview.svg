@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 140" fill="none" role="img" aria-label="Route Preview Card">
+  <rect width="420" height="140" rx="12" fill="#071D3B"/>
+  <rect x="1" y="1" width="418" height="138" rx="11" stroke="#F59E0B" stroke-opacity="0.25"/>
+  <!-- Subtle Route Line -->
+  <path d="M52 86C125 36 295 36 368 86" stroke="#F59E0B" stroke-width="3" stroke-dasharray="6 6" stroke-linecap="round"/>
+  <!-- Origin Node -->
+  <circle cx="52" cy="86" r="10" fill="#F59E0B"/>
+  <circle cx="52" cy="86" r="4" fill="#071D3B"/>
+  <text x="52" y="114" text-anchor="middle" fill="#E2E8F0" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="600">PICKUP POINT</text>
+  <!-- Mid Car Badge -->
+  <rect x="176" y="34" width="68" height="28" rx="14" fill="#0F2C59" stroke="#F59E0B"/>
+  <text x="210" y="52" text-anchor="middle" fill="#FFFFFF" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="700">CARPOOL</text>
+  <!-- Destination Node -->
+  <circle cx="368" cy="86" r="10" fill="#10B981"/>
+  <circle cx="368" cy="86" r="4" fill="#FFFFFF"/>
+  <text x="368" y="114" text-anchor="middle" fill="#E2E8F0" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="600">BRACU GATE</text>
+</svg>

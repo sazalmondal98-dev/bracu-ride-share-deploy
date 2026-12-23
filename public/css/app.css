@@ -1,0 +1,327 @@
+/* Bracu Ride Share Custom Styles (Bootstrap 5 Companion) */
+:root {
+    --bracu-navy-deep: #071D3B;
+    --bracu-navy: #0F2C59;
+    --bracu-navy-soft: #163B70;
+    --bracu-gold: #F59E0B;
+    --bracu-gold-bright: #EAB308;
+    --bracu-gold-soft: #FEF3C7;
+    --bracu-bg: #F5F7FA;
+    --bracu-surface: #FFFFFF;
+    --bracu-border: #E2E8F0;
+    --bracu-text: #0F172A;
+    --bracu-muted: #64748B;
+    --bracu-emerald: #10B981;
+    /* Legacy variable aliases for compatibility */
+    --bracu-blue: #0F2C59;
+    --bracu-blue-light: #163B70;
+}
+
+body {
+    background-color: var(--bracu-bg);
+    color: var(--bracu-text);
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+/* Headings */
+h1, h2, h3, h4, h5, h6,
+.h1, .h2, .h3, .h4, .h5, .h6 {
+    color: var(--bracu-navy-deep);
+}
+
+/* Navbar */
+.navbar-bracu {
+    background: linear-gradient(135deg, var(--bracu-navy-deep) 0%, var(--bracu-navy) 100%);
+    border-bottom: 3px solid var(--bracu-gold);
+}
+
+.navbar-bracu .navbar-brand {
+    color: #FFFFFF;
+    letter-spacing: -0.01em;
+}
+
+.bracu-brand-crest {
+    width: 28px;
+    height: 28px;
+    object-fit: contain;
+    vertical-align: middle;
+}
+
+.navbar-bracu .nav-link {
+    white-space: nowrap;
+    font-size: 0.85rem;
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+    color: rgba(255, 255, 255, 0.86);
+    border-radius: 0.4rem;
+    transition: color 0.15s ease, background-color 0.15s ease;
+}
+
+.navbar-bracu .nav-link:hover,
+.navbar-bracu .nav-link:focus {
+    color: #FFFFFF;
+    background-color: rgba(245, 158, 11, 0.14);
+}
+
+.navbar-bracu .nav-link.active {
+    color: var(--bracu-gold);
+    font-weight: 600;
+    background-color: rgba(245, 158, 11, 0.12);
+}
+
+.bracu-role-pill {
+    background-color: rgba(245, 158, 11, 0.18);
+    color: #FDE68A;
+    border: 1px solid rgba(245, 158, 11, 0.45);
+    font-weight: 600;
+    letter-spacing: 0.04em;
+}
+
+/* Cards & Surfaces */
+.card {
+    background-color: var(--bracu-surface);
+    border: 1px solid var(--bracu-border);
+    border-radius: 0.75rem;
+    box-shadow: 0 2px 10px rgba(7, 29, 59, 0.05);
+}
+
+.card-header {
+    background-color: var(--bracu-surface);
+    border-bottom: 1px solid var(--bracu-border);
+    color: var(--bracu-navy-deep);
+    font-weight: 600;
+    border-top-left-radius: 0.75rem !important;
+    border-top-right-radius: 0.75rem !important;
+}
+
+.bg-light {
+    background-color: var(--bracu-bg) !important;
+}
+
+/* Primary & Accent Buttons */
+.btn-primary {
+    background-color: var(--bracu-navy);
+    border-color: var(--bracu-navy);
+    color: #FFFFFF;
+}
+
+.btn-primary:hover,
+.btn-primary:focus,
+.btn-primary:active {
+    background-color: var(--bracu-navy-deep) !important;
+    border-color: var(--bracu-navy-deep) !important;
+    color: #FFFFFF !important;
+}
+
+.btn-outline-primary {
+    color: var(--bracu-navy);
+    border-color: var(--bracu-navy);
+}
+
+.btn-outline-primary:hover,
+.btn-outline-primary:focus,
+.btn-outline-primary:active {
+    background-color: var(--bracu-navy) !important;
+    border-color: var(--bracu-navy) !important;
+    color: #FFFFFF !important;
+}
+
+.btn-bracu-accent {
+    background-color: var(--bracu-gold);
+    border-color: var(--bracu-gold);
+    color: var(--bracu-navy-deep);
+    font-weight: 600;
+}
+
+.btn-bracu-accent:hover,
+.btn-bracu-accent:focus {
+    background-color: var(--bracu-gold-bright);
+    border-color: var(--bracu-gold-bright);
+    color: var(--bracu-navy-deep);
+}
+
+/* Primary text & border harmonization */
+.text-primary {
+    color: var(--bracu-navy) !important;
+}
+
+.bg-primary {
+    background-color: var(--bracu-navy) !important;
+}
+
+.border-primary {
+    border-color: var(--bracu-navy) !important;
+}
+
+a {
+    color: var(--bracu-navy);
+}
+
+a:hover {
+    color: var(--bracu-navy-deep);
+}
+
+.navbar a,
+.btn {
+    text-decoration: none;
+}
+
+/* Form Controls */
+.form-control,
+.form-select {
+    border-color: var(--bracu-border);
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--bracu-navy);
+    box-shadow: 0 0 0 0.2rem rgba(15, 44, 89, 0.14);
+}
+
+select.form-select {
+    -webkit-appearance: none;
+    appearance: none;
+}
+
+/* Tables */
+.table > thead.table-light th,
+.table > thead th {
+    background-color: var(--bracu-bg);
+    color: var(--bracu-navy-deep);
+    border-bottom-color: var(--bracu-border);
+    font-weight: 600;
+}
+
+/* Status Badges */
+.badge {
+    font-weight: 600;
+    letter-spacing: 0.01em;
+}
+
+.badge-nonprofit {
+    background-color: #ECFDF5;
+    color: #065F46;
+    border: 1px solid #A7F3D0;
+    font-weight: 600;
+}
+
+.badge-bracu-gold {
+    background-color: var(--bracu-gold-soft);
+    color: #92400E;
+    border: 1px solid #FCD34D;
+    font-weight: 600;
+}
+
+.privacy-masked {
+    font-size: 0.85rem;
+    color: var(--bracu-muted);
+    background: var(--bracu-bg);
+    border: 1px solid var(--bracu-border);
+    padding: 0.25rem 0.5rem;
+    border-radius: 0.375rem;
+    display: inline-block;
+}
+
+/* Theme Visual Components */
+.bracu-hero-card {
+    background: linear-gradient(135deg, var(--bracu-navy-deep) 0%, var(--bracu-navy) 100%);
+    color: #FFFFFF;
+    border: 1px solid rgba(245, 158, 11, 0.35);
+    border-radius: 0.85rem;
+}
+
+.bracu-hero-card h1,
+.bracu-hero-card h2,
+.bracu-hero-card h3,
+.bracu-hero-card h4,
+.bracu-hero-card h5,
+.bracu-hero-card h6 {
+    color: #FFFFFF;
+}
+
+.bracu-empty-state {
+    background-color: var(--bracu-surface);
+    border: 1px dashed #CBD5E1;
+    border-radius: 0.75rem;
+    padding: 1.75rem 1rem;
+    text-align: center;
+}
+
+.bracu-empty-state img {
+    max-width: 240px;
+    width: 100%;
+    height: auto;
+    margin: 0 auto 0.75rem;
+    display: block;
+}
+
+.bracu-route-preview-img {
+    width: 100%;
+    max-width: 420px;
+    height: auto;
+    border-radius: 0.75rem;
+    border: 1px solid var(--bracu-border);
+}
+
+/* Modal Header */
+.modal-header {
+    background-color: var(--bracu-navy-deep);
+    color: #FFFFFF;
+    border-bottom: 2px solid var(--bracu-gold);
+}
+
+.modal-header .modal-title {
+    color: #FFFFFF;
+}
+
+.modal-header .btn-close {
+    filter: invert(1) grayscale(100%) brightness(200%);
+}
+
+/* Module 2 Feature 5: Disappearing Notification Toast Stack */
+.disappearing-toast-stack {
+    position: fixed;
+    top: 72px;
+    right: 20px;
+    z-index: 1080;
+    width: 360px;
+    max-width: calc(100vw - 32px);
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+    pointer-events: none;
+}
+
+.disappearing-toast {
+    pointer-events: auto;
+    background: #ffffff;
+    border: 1px solid var(--bracu-border);
+    border-radius: 0.65rem;
+    box-shadow: 0 10px 28px rgba(7, 29, 59, 0.16);
+    border-left: 4px solid var(--bracu-navy);
+    overflow: hidden;
+    transition: opacity 0.35s ease, transform 0.35s ease;
+}
+
+.disappearing-toast.toast-success { border-left-color: var(--bracu-emerald); }
+.disappearing-toast.toast-warning { border-left-color: var(--bracu-gold); }
+.disappearing-toast.toast-danger  { border-left-color: #DC2626; }
+.disappearing-toast.toast-info    { border-left-color: var(--bracu-navy); }
+
+.disappearing-toast.is-hiding {
+    opacity: 0;
+    transform: translateX(24px);
+}
+
+.disappearing-toast-progress {
+    height: 3px;
+    width: 100%;
+    background: rgba(15, 44, 89, 0.12);
+}
+
+.disappearing-toast-bar {
+    height: 100%;
+    width: 100%;
+    background: currentColor;
+    transform-origin: left center;
+}
