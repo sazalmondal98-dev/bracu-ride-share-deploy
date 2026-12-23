@@ -8,8 +8,8 @@ COPY public ./public
 COPY vite.config.js ./
 RUN npm run build
 
-# Stage 2: PHP 8.3 + Laravel runtime
-FROM php:8.3-cli-bookworm
+# Stage 2: PHP 8.4 + Laravel runtime
+FROM php:8.4-cli-bookworm
 
 # Install system dependencies & PHP extensions required by Laravel + SQLite
 RUN apt-get update && apt-get install -y --no-install-recommends \
